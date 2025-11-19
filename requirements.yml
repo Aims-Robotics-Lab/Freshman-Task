@@ -1,0 +1,9 @@
+name: FRESHMAN
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - matplotlib
+  - pip
+  - pip:
